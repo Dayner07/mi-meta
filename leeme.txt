@@ -1,0 +1,53 @@
+MI META — VERSIÓN 3
+
+NUEVO: META INDIVIDUAL POR CORTES
+La columna individual muestra una tarjeta por corte: nota registrada o nota
+necesaria, porcentaje y definitiva proyectada. El plan se actualiza al cambiar
+una nota o porcentaje. Ejemplo: 2.1 al 30%, meta 3.0 => 3.39 en el corte 2 al
+30% y 3.39 en el corte 3 al 40%. Si el corte 2 ya tiene 3.0, necesita 3.68 en
+el tercero. Con evaluaciones parciales, muestra también lo necesario en las
+formativas o parcial que faltan, respetando las notas ya registradas.
+Es una distribución posible que usa la misma nota para evaluaciones pendientes.
+Si la meta es imposible, muestra el máximo alcanzable en lugar de sugerir notas
+fuera de escala. La meta individual sigue siendo opcional.
+
+PUBLICAR
+Descomprime el ZIP y arrastra la carpeta que contiene index.html a Netlify Drop.
+No necesita compilación ni claves API.
+
+DOS TABLAS
+1. Materias: créditos, notas por corte y definitiva.
+2. Plan: nota necesaria en lo pendiente y final proyectada para la meta general.
+Pulsa una nota o Editar para cambiar un corte. Puedes usar nota directa o
+formativas/parcial, ajustar porcentajes y agregar o eliminar evaluaciones y cortes.
+Vacío significa pendiente; 0 es una nota registrada. Una nota con * es parcial.
+
+METAS
+La meta general se puede cambiar. Las metas por materia están desactivadas de
+forma predeterminada. Activa la opción y escribe una meta solo en las materias
+que quieras (por ejemplo 3.0 para aprobar). Deja las demás vacías.
+Las metas individuales se calculan independientemente del plan general.
+El plan general propone la misma nota en las evaluaciones pendientes ponderadas
+por créditos y porcentajes; no es la única combinación posible. Alcanzar el
+promedio general no implica aprobar todas las materias. Se muestra la nota
+necesaria redondeada hacia arriba a dos decimales, sin redondeos universitarios.
+
+FOTOS Y CRÉDITOS
+Ahora reconoce textos como:
+PROCESO DEL SOFTWARE | 4 Créditos
+Programación ; 4
+Base de datos | Créditos: 4
+Separa el nombre de los créditos y muestra una tabla editable de revisión.
+Si los créditos faltan o son ambiguos, quedan VACÍOS; no asigna 3 automáticamente.
+No importa hasta completar los créditos. Quita encabezados o filas no pertinentes.
+El OCR puede equivocarse: confirma todos los nombres y valores antes de importar.
+Tablas sin la etiqueta créditos o sin separador explícito pueden requerir edición.
+El motor Tesseract.js 5.1.1 descarga sus archivos por internet; procesa la foto
+en el navegador. Las fuentes también usan internet, con alternativa del sistema.
+
+DATOS
+Se conserva la clave de guardado de la versión anterior. Al actualizar en el mismo
+dominio/navegador se cargan los semestres existentes. También puedes restaurar
+un respaldo JSON antiguo. Créditos incorrectos ya guardados no se cambian solos:
+edítalos en la materia. Descarga un respaldo antes de cambiar dominio o dispositivo.
+Los archivos HTML y ZIP contienen el mismo código. No hay cuentas ni sincronización.
